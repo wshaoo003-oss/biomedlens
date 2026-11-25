@@ -24,7 +24,7 @@
 需要 Node.js 24 LTS 和 npm。源码要求 Node.js 至少 22.13.0，自动检查使用 Node.js 24。首次安装需要网络。
 
 ```bash
-git clone https://github.com/wshao07/biomedlens.git
+git clone https://github.com/wshaoo003-oss/biomedlens.git
 cd biomedlens
 npm ci
 npm run build
