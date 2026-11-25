@@ -33,7 +33,7 @@ npm run build
 首次初始化本地 D1 表（已有表时不要重复执行）：
 
 ```bash
-npx wrangler d1 execute DB --local --config dist/server/wrangler.json --file drizzle/0000_bouncy_kinsey_walden.sql
+npx wrangler d1 execute DB --local --persist-to .wrangler/state --config dist/server/wrangler.json --file drizzle/0000_bouncy_kinsey_walden.sql
 ```
 
 随后启动开发服务，打开终端显示的网址：
